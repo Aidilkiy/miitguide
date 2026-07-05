@@ -1,0 +1,9 @@
+flutter_icons:
+  android: true
+  ios: true
+  image_path: "assets/MIITGuide.png"
+  adaptive_icon_background: "#ffffff"
+  adaptive_icon_foreground: "assets/MIITGuide.png"
+  adaptive_icon_mask: true
+  adaptive_icon_padding: true
+  adaptive_icon_round: true
