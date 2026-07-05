@@ -7,6 +7,7 @@ flutter_app/**/node_modules/
 flutter_app/**/serviceAccountKey.json
 flutter_app/**/google-services.json
 flutter_app/**/GoogleService-Info.plist
+flutter_app/lib/firebase_options.dart
 flutter_app/**/*.iml
 flutter_app/.idea/
 flutter_app/.vscode/

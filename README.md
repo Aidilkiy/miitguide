@@ -29,4 +29,4 @@ Built with Unity and AR Foundation, developed as the navigation engine embedded 
 
 ## Note on this repo
 
-Generated/cache folders (Flutter's `build/`, `.dart_tool/`; Unity's `Library/`, `obj/`, build outputs) are intentionally excluded — they're regenerated automatically by their respective toolchains and don't belong in version control. Firebase service account keys have also been excluded for security.
+Generated/cache folders (Flutter's `build/`, `.dart_tool/`; Unity's `Library/`, `obj/`, build outputs) are intentionally excluded — they're regenerated automatically by their respective toolchains and don't belong in version control. Firebase service account keys and `lib/firebase_options.dart` (real Firebase project config) have also been excluded for security — see `lib/firebase_options.example.dart` for the expected shape, and regenerate a real one via `flutterfire configure` if running this locally.
