@@ -2,6 +2,8 @@
 
 Final year project for UniKL MIIT — an AR-based campus navigation and information app, combining a Flutter mobile app with a Unity augmented-reality indoor navigation module.
 
+![MIITGuide AR navigation demo](./miitguide-demo.gif)
+
 ## Structure
 
 This repo has two parts, matching the actual architecture of the project:
